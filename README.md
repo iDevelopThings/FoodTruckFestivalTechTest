@@ -21,6 +21,8 @@ php artisan import:data
 
 # API
 
+If you use jetbrains ides, there's also a http client file at `.tech_test/api.rest` to quickly try out the endpoints.
+
 ## List all trucks
 
 **GET** `/api/trucks`
