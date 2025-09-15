@@ -1,0 +1,58 @@
+### List all trucks(with no filters)
+GET {{host}}/api/trucks
+Content-Type: application/json
+
+### Trucks with vegetarian options
+GET {{host}}/api/trucks?vegetarian=yes
+Content-Type: application/json
+
+### Trucks without vegetarian options
+GET {{host}}/api/trucks?vegetarian=no
+Content-Type: application/json
+
+### Trucks with vegetarian options, that are mexican food type
+GET {{host}}/api/trucks?vegetarian=no&food_type=Mexican
+Content-Type: application/json
+
+### Trucks ordered by dietary score
+GET {{host}}/api/trucks?order=dietary_score
+Content-Type: application/json
+
+### Trucks ordered by avg rating
+GET {{host}}/api/trucks?order=avg_rating
+Content-Type: application/json
+
+### Menu for a truck
+GET {{host}}/api/trucks/1/menu
+Content-Type: application/json
+
+### Add a truck rating, with comment
+POST {{host}}/api/trucks/1/rate
+Content-Type: application/json
+
+{
+  "rating": 4,
+  "comment": "Great food."
+}
+
+### Add a truck rating
+POST {{host}}/api/trucks/1/rate
+Content-Type: application/json
+
+{
+  "rating": 4
+}
+
+### Top 3 rated trucks
+GET {{host}}/api/trucks/popular
+Content-Type: application/json
+
+### Truck/Item search
+GET {{host}}/api/search?query=bbq
+Content-Type: application/json
+
+### Recommended items
+GET {{host}}/api/recommend/1
+
+### Stats
+GET {{host}}/api/stats

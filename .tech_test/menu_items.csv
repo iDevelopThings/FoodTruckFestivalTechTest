@@ -1,0 +1,16 @@
+Truck name,Item name,Price,Category,Is vegetarian,Is available
+Taco Fiesta,Carne Asada Taco,3.50,main,no,yes
+Taco Fiesta,Vegetarian Quesadilla,5.00,main,yes,yes
+Taco Fiesta,Churros,2.50,dessert,yes,yes
+Bangkok Bites,Pad Thai,8.00,main,yes,yes
+Bangkok Bites,Green Curry Chicken,9.00,main,no,yes
+Bangkok Bites,Mango Sticky Rice,4.50,dessert,yes,no
+Smokey Joe's BBQ,Pulled Pork Sandwich,7.50,main,no,yes
+Smokey Joe's BBQ,BBQ Ribs,12.00,main,no,yes
+Smokey Joe's BBQ,Coleslaw,2.50,appetizer,no,yes
+Bella Pasta,Margherita Pizza,9.00,main,yes,yes
+Bella Pasta,Spaghetti Carbonara,10.00,main,no,yes
+Bella Pasta,Tiramisu,5.50,dessert,yes,no
+Green Garden,Quinoa Bowl,7.50,main,yes,yes
+Green Garden,Lentil Soup,5.00,appetizer,yes,yes
+Green Garden,Fresh Smoothie,4.00,beverage,yes,yes
