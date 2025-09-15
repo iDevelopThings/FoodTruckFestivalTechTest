@@ -320,7 +320,7 @@ Content-Type: application/json
 ```
 
 ## Assumptions:
-
+- I store all prices in cents, rather than float/double
 - We don't need any kind of api authentication with JWT or equivalent
 - We wouldn't expose sensitive data for a truck, like the truck owners email/name
 - In a typical app we'd probably use some morph/many-to-many relation for ratings(but felt unnecessary for this test)
